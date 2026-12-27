@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying mathematical manuscript."
+type: software
+title: "Equality in László's inequality for three real matrices"
+version: 1.0.0
+date-released: 2026-12-27
+license: MIT
+authors:
+  - family-names: Kim
+    given-names: Kangsu
+    affiliation: "KΛRMA Research"
+    orcid: "https://orcid.org/0009-0003-3133-8151"
+    email: "KARMA082@proton.me"
+preferred-citation:
+  type: unpublished
+  title: "Equality in László's inequality for three real matrices"
+  authors:
+    - family-names: Kim
+      given-names: Kangsu
+      affiliation: "KΛRMA Research"
+      orcid: "https://orcid.org/0009-0003-3133-8151"
+      email: "KARMA082@proton.me"
+  year: 2026
+# Kangsu Kim | ORCID 0009-0003-3133-8151 | KΛRMA Research | KARMA082@proton.me
+# Large language models (Claude Opus, Gemini, and GPT/Codex) were used in proof search, exact-integer verification, and drafting. I directed the research, set the verification standards, reviewed all results, and take full responsibility for the content.
