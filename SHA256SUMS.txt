@@ -1,9 +1,7 @@
-# Kangsu Kim | ORCID 0009-0003-3133-8151 | KΛRMA Research | KARMA082@proton.me
-# Large language models (Claude Opus, Gemini, and GPT/Codex) were used in proof search, exact-integer verification, and drafting. I directed the research, set the verification standards, reviewed all results, and take full responsibility for the content.
-790f9f23cef633365d38740d8155404c386c4ca55e84d54897dc04de9d315b09  CITATION.cff
+d8e4ff8d98276de7fd58b37032ec5481acef6f2ca321eb5fd55f63ff30beecb6  CITATION.cff
 51ca6aeaba5f571fac9905e1a2755069c66bcc9f62fdc06e254155778a81d6e9  LICENSE
-2ec2e71665151d89bcb5b6d3b0d066ebadd882ab904a22675f323f7074bd9455  MANUSCRIPT.md
-47263b11b9321bc7fe1b8471854be68a5f610efee89d6813205aab1e5d9a6162  MANUSCRIPT.pdf
-9dfd3389f64360fc0d4cd7a3ae1e97f398e41bcabbafe89b5f857ae07730dc36  MANUSCRIPT.tex
-b28887f46fb7b4fa2fe28c86e485493fbd4d94b146499569a3e01ec28e819693  README.md
+7cbbea48e4832e3f55b5d5a75eef8c04c3c6eccc82f5b4cb692d61bffc7d625f  MANUSCRIPT.md
+ada9e2b09f5d1a400f8d4b27b6b45443c2911e68d910e59de7b192cf10d0baa4  MANUSCRIPT.pdf
+494f92dd229a63efecbd176820332444d87982d5c82d4420eff16bae4a2fb0f5  MANUSCRIPT.tex
+988bc75857c87e247d92bc0c48c2fd4b1920b75870bf9f854bef4444c990387d  README.md
 9d11daef23a4a82e944ca311dc6c0bd584cf73b68a7331e0b21c64c9000d0032  verify.py

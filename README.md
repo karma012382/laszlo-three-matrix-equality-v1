@@ -4,7 +4,7 @@ László's inequality bounds how far three matrices are from commuting, through 
 
 Kangsu Kim | ORCID 0009-0003-3133-8151 | KΛRMA Research | KARMA082@proton.me
 
-Version 1.0.0 · 2026-12-27 · MIT
+Version 1.0.1 · 2026-12-30 · MIT
 
 ## Reading the proof
 
@@ -21,8 +21,8 @@ python -I -B -X utf8 verify.py
 python -I -B -X utf8 verify.py --force-fail
 ```
 
-The first command checks 26 scalar rows, 217 Bernstein coefficients on 31 intervals, the signed plane identities and 4,623 real triples. Expect `FloatOps=0 BAD=0` and exit 0. The second negates a minimum coefficient. Expect `BAD=1` and exit 1. The program checks the scalar inequalities by Bernstein coefficients independently of the table in Section 14.
+The first command checks 26 scalar rows, 217 Bernstein coefficients on 31 intervals, the signed plane identities and 4,623 real triples. Expect `FloatOps=0 BAD=0` and exit 0. The second negates a minimum coefficient. Expect `BAD=1` and exit 1. The program checks the scalar inequalities by Bernstein coefficients separately from the table in Section 14.
 
-The checksum file covers the seven other files. Run `sha256sum -c SHA256SUMS.txt` where available. Compile the TeX source with Tectonic in a separate copy to preserve the supplied checksums.
+The checksum file covers the seven other files. Run `sha256sum -c SHA256SUMS.txt` where available. Compile the TeX source with pdfLaTeX in a separate copy to preserve the supplied checksums.
 
 Large language models (Claude Opus, Gemini, and GPT/Codex) were used in proof search, exact-integer verification, and drafting. I directed the research, set the verification standards, reviewed all results, and take full responsibility for the content.

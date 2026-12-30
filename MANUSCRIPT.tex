@@ -8,7 +8,7 @@
 \pagestyle{fancy}\fancyhf{}
 \fancyhead[L]{\small\sffamily\color{ink}MATRIX INEQUALITIES\quad / \quad EQUALITY CASES}
 \fancyhead[R]{\small\sffamily\color{sea}Kangsu Kim}
-\fancyfoot[L]{\footnotesize\sffamily\color{sea}27 DECEMBER 2026}
+\fancyfoot[L]{\footnotesize\sffamily\color{sea}v1.0.1\quad / \quad 30 DECEMBER 2026}
 \fancyfoot[R]{\small\sffamily\thepage}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{3.5pt plus 1pt}
@@ -27,7 +27,7 @@
 {\small ORCID 0009-0003-3133-8151\quad\texttt{KARMA082@proton.me}}\par\vspace{3pt}
 {\color{sea}\hrule height 1.2pt}
 
-\begingroup\small {\bfseries\color{ink} Abstract.} For three real matrices put $D=A[B,C]+B[C,A]+C[A,B]$ and $S=\|A\|^2\|[B,C]\|^2+\|B\|^2\|[C,A]\|^2+\|C\|^2\|[A,B]\|^2$ in the Frobenius norm. Hu, Lian and Tian proved L\'aszl\'o's inequality $\|D\|^2\le\frac32S$ in every order and asked which triples attain equality. If $S>0$, these are exactly the triples of nonzero, pairwise orthogonal matrices of trace zero whose rows and columns lie in one common plane. Zixuan He stated this classification earlier, in an abstract that relies on the computer certificate of Hu, Lian and Tian. We give a written proof that does not use the certificate. We also classify equality in Shikunov's stronger inequality $\sqrt2\|D\|\le\mu$, where $\mu$ is a nuclear norm, and find one further class there. The proof follows Shikunov's analytic argument and tracks strictness at every step.\par\endgroup
+\begingroup\small {\bfseries\color{ink} Abstract.} For three real matrices put $D=A[B,C]+B[C,A]+C[A,B]$ and $S=\|A\|^2\|[B,C]\|^2+\|B\|^2\|[C,A]\|^2+\|C\|^2\|[A,B]\|^2$ in the Frobenius norm. Hu, Lian and Tian proved L\'aszl\'o's inequality $\|D\|^2\le\frac32S$ in every order and asked which triples attain equality. If $S>0$, these are exactly the triples of nonzero, pairwise orthogonal matrices of trace zero whose rows and columns lie in one common plane. Zixuan He stated this classification earlier, in an abstract that relies on the computer certificate of Hu, Lian and Tian. We give a computer-free written proof. We also classify equality in Shikunov's stronger inequality $\sqrt2\|D\|\le\mu$, where $\mu$ is a nuclear norm, and find one further class there. The proof follows Shikunov's analytic argument and tracks strictness at every step.\par\endgroup
 
 \section*{\sffamily\color{ink}1. Equality and its support}
 
@@ -409,19 +409,19 @@ All 26 values of $m_*$ are positive. This proves (9) and (10). In the remaining 
 
 \subsection*{\sffamily\color{sea}A second arithmetic check}
 
-The accompanying program \mbox{\texttt{verify.py}} expands each row on $h=l+(u-l)t$ by exact interpolation. For power coefficients $d_j$ it computes the degree-six Bernstein coefficients $\sum_{j\le k}d_j\binom{k}{j}/\binom{6}{j}$, bisecting intervals with a nonpositive coefficient. The basis functions are nonnegative and sum to one. Over 31 final intervals all 217 coefficients are positive, with minimum $365057275/1358954496$ for the scaled rows $1000F_{ij}$. This minimum refers to coefficients on this subdivision. The program checks positivity independently of the integer table above.
+The accompanying program \mbox{\texttt{verify.py}} expands each row on $h=l+(u-l)t$ by exact interpolation. For power coefficients $d_j$ it computes the degree-six Bernstein coefficients $\sum_{j\le k}d_j\binom{k}{j}/\binom{6}{j}$, bisecting intervals with a nonpositive coefficient. The basis functions are nonnegative and sum to one. Over 31 final intervals all 217 coefficients are positive, with minimum $365057275/1358954496$ for the scaled rows $1000F_{ij}$. This minimum refers to coefficients on this subdivision. The program checks positivity separately from the integer table above.
 
 \section*{\sffamily\color{ink}15. Verification and attribution}
 
-{\bfseries\color{ink} Finite checks.} Run \mbox{\texttt{python -I -B -X utf8 verify.py}} with Python 3.9 or later. Adding \mbox{\texttt{{-}{-}force-fail}} negates one minimum Bernstein coefficient and gives exit code one. All calculations use integers or exact fractions. The proof is written, not formalized in a proof assistant. The program checks finite parts of it.
+{\bfseries\color{ink} Finite checks.} Run \mbox{\texttt{python -I -B -X utf8 verify.py}} with Python 3.9 or later. Adding \mbox{\texttt{{-}{-}force-fail}} negates one minimum Bernstein coefficient and gives exit code one. All calculations use integers or exact fractions.
 
-The script tests 4,623 real triples, including all 4,096 binary triples of order two, higher-order examples through order six, changes of support and degenerate cases. It recovers the projection in (i) as in A. In (ii), $D$ is a nonzero traceless two-by-two block, so $DD^*+D^*D=\|D\|^2P_E$ by direct multiplication. The script checks span membership by a Gram determinant since $D\ne0$ implies independence. It also tests block invariance and support of the commutators. These samples check the criteria on the stated inputs only.
+The script tests 4,623 real triples, including all 4,096 binary triples of order two, higher-order examples through order six, changes of support and degenerate cases. It recovers the projection in (i) as in A. In (ii), $D$ is a nonzero traceless two-by-two block, so $DD^*+D^*D=\|D\|^2P_E$ by direct multiplication. The script checks span membership by a Gram determinant since $D\ne0$ implies independence. It also tests block invariance and support of the commutators.
 
 To compare with the nuclear norm exactly let $a,b,c$ be the elementary symmetric functions of the eigenvalues of $(V^*V)(U^*U)$. They are computed by traces and determinant. These eigenvalues are the squared singular values of $T$, padded to three, by cycling rectangular factors. Squaring the pairwise product sum of the singular values gives $(\mu^2-a)^2=4b+8\mu\sqrt c$. For $L=2\|D\|^2<a$ the inequality is strict. On $L\ge a$ compare $(L-a)^2-4b$ to $8\sqrt{cL}$, checking signs before squaring. The difference is strictly convex, nonpositive at $a$, and has its unique zero there or to the right at $\mu^2$ (if $b=0$, also $c=0$).
 
 {\bfseries\color{ink} Prior work.} L\'aszl\'o [1, (4.6)] conjectured the inequality for real matrices and asked about real or complex matrices of every order. Hu, Lian and Tian [2, Theorem 1.1] proved it for real matrices of every order with a computer-assisted certificate. They settled equality for traceless matrices of order two [2, Remark 1.2] and asked for all equality triples [2, Section 7]. Nicolas [3, Proposition 3.2] classified equality for real and complex matrices of order two, and Dong [6, Theorem 3.1] gave another criterion there.
 
-Zixuan He stated the classification in Theorem A on 12 December 2026 in the abstract of a Zenodo record [5]. The abstract derives it from relations that it attributes to the certificate of [2]. The record was removed on 18 December 2026, and only the abstract remains readable, through DataCite. The proof given here uses neither the certificate nor those relations. The abstract does not mention the nuclear norm inequality of Theorem B.
+Zixuan He stated the classification in Theorem A on 12 December 2026 in the abstract of a Zenodo record [5]. The abstract derives it from relations that it attributes to the certificate of [2]. The proof given here uses neither the certificate nor those relations. The abstract does not mention the nuclear norm inequality of Theorem B.
 
 Shikunov [4, Theorem 1.1] proved the nuclear norm bound and the sharp complex inequality in every order. Sections 3 to 14 follow Shikunov's argument. The dual expression is [4, Corollary 4.2], and the estimates, numerical constants and tables of Sections 5 to 14 are taken from [4]. New here are the classification at trace zero, where [4] argues by continuity, the equality analysis for $x\le1$, the cases $q=0$ and $K_{11}=0$, and strict inequalities throughout.
 
